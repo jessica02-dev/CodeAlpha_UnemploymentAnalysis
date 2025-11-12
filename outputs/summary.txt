@@ -1,0 +1,8 @@
+Overall mean unemployment: 11.788
+Overall median unemployment: 8.350
+Pre-COVID mean (<2020-03-01): 9.509533582089553
+During-COVID mean: 17.77436274509804
+Post-COVID mean: nan
+Max observed: 76.74 on 2020-04-30
+Cleaned CSV: outputs\cleaned_unemployment_data.csv
+Plots: outputs\time_series_unemployment.png, outputs\monthly_boxplot_unemployment.png, outputs\yearly_avg_unemployment.png
